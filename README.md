@@ -101,7 +101,3 @@ K.R. Mangalam University
 
 !\[LinkedIn Profile](Screenshots/linkedin\_profile.png)
 
-
-
-
-
