@@ -10,15 +10,11 @@ CS Fundamentals Capstone Project demonstrating Linux commands, Bash scripting, G
 
 
 
-- Name: Nazmul Hussain
-
-- Roll Number: 2601060197
-
-- Course: BCA – Artificial Intelligence & Data Science
-
-- University: K.R. Mangalam University
-
-- GitHub: https://github.com/nazmulhussain-glitch
+* Name: Nazmul Hussain
+* Roll Number: 2601060197
+* Course: BCA – Artificial Intelligence \& Data Science
+* University: K.R. Mangalam University
+* GitHub: https://github.com/nazmulhussain-glitch
 
 
 
@@ -27,11 +23,8 @@ CS Fundamentals Capstone Project demonstrating Linux commands, Bash scripting, G
 
 
 1. Linux commands and system documentation.
-
 2. Shell scripting and backup automation.
-
 3. GitHub REST API and JSONPlaceholder API interaction.
-
 4. Personal developer portfolio and career roadmap.
 
 
@@ -40,19 +33,13 @@ CS Fundamentals Capstone Project demonstrating Linux commands, Bash scripting, G
 
 
 
-- Ubuntu Linux and WSL2
-
-- Bash scripting
-
-- Git and GitHub
-
-- GitHub REST API
-
-- JSONPlaceholder API
-
-- cURL and jq
-
-- HTML and CSS
+* Ubuntu Linux and WSL2
+* Bash scripting
+* Git and GitHub
+* GitHub REST API
+* JSONPlaceholder API
+* cURL and jq
+* HTML and CSS
 
 
 
@@ -76,15 +63,11 @@ https://nazmulhussain-glitch.github.io/DeveloperPortfolio/
 
 
 
-- Linux: System profile and command outputs.
-
-- ShellScripts: System information and backup scripts.
-
-- API: GitHub profile and sample API data.
-
-- Portfolio: Resume and learning roadmap.
-
-- Screenshots: Project demonstration screenshots.
+* Linux: System profile and command outputs.
+* ShellScripts: System information and backup scripts.
+* API: GitHub profile and sample API data.
+* Portfolio: Resume and learning roadmap.
+* Screenshots: Project demonstration screenshots.
 
 
 
@@ -92,9 +75,33 @@ https://nazmulhussain-glitch.github.io/DeveloperPortfolio/
 
 
 
-Nazmul Hussain  
+Nazmul Hussain
 
-BCA – Artificial Intelligence & Data Science  
+BCA – Artificial Intelligence \& Data Science
 
 K.R. Mangalam University
+
+\## Project Screenshots
+
+
+
+\### Backup Script Demonstration
+
+!\[Backup Demo](Screenshots/backup\_demo.png)
+
+
+
+\### GitHub Profile
+
+!\[GitHub Profile](Screenshots/github\_profile.png)
+
+
+
+\### LinkedIn Profile
+
+!\[LinkedIn Profile](Screenshots/linkedin\_profile.png)
+
+
+
+
 
