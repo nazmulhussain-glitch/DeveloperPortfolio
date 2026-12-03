@@ -1,0 +1,25 @@
+# Backup archives
+Backups/*.tar.gz
+
+# Temporary files
+*.tmp
+*.log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Backups/*.tar.gz
